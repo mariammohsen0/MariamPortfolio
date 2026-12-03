@@ -1,0 +1,65 @@
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0)
+    }
+
+    50% {
+        transform: translateY(-13px)
+    }
+}
+
+@keyframes orbit {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+.hero-glass {
+    animation: float 7s ease-in-out infinite
+}
+
+.orbit-one {
+    animation: orbit 32s linear infinite
+}
+
+.orbit-two {
+    animation: orbit 48s linear infinite reverse
+}
+
+.orb-a {
+    animation: float 5s ease-in-out infinite
+}
+
+.orb-b {
+    animation: float 6s ease-in-out infinite reverse
+}
+
+.menu-toggle span {
+    transition: transform .25s, opacity .25s
+}
+
+.menu-toggle[aria-expanded=true] span:first-child {
+    transform: translateY(4px) rotate(45deg)
+}
+
+.menu-toggle[aria-expanded=true] span:last-child {
+    transform: translateY(-4px) rotate(-45deg)
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    *,
+    *:before,
+    *:after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none
+    }
+}
