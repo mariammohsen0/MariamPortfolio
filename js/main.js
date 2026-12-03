@@ -219,7 +219,7 @@
     function initPage() {
 
         // Projects
-        renderProjects("home-projects", 3);
+        renderProjects("home-projects", 4);
         renderProjects("all-projects");
 
         // Services
